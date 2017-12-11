@@ -1,5 +1,5 @@
-使用thrift 版本为：Apache Thrift v0.10.0
-测试使用 分支为demo
+#使用thrift 版本为：Apache Thrift v0.10.0
+#测试使用 分支为demo
 thirft 的概念可参考http://blog.csdn.net/xyw_blog/article/details/8950140#打包
 
 gradle 的配置文件为build.ragral 修改 archivesBaseName = 'client' 对打包后jar包的包名
